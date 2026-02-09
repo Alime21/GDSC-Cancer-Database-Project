@@ -1,0 +1,16 @@
+use gdsc_db;
+INSERT INTO drugs (DRUG_ID, DRUG_NAME, COMPANY_ID) 
+VALUES (99999, 'Experimental-X', 101);
+
+SELECT * FROM drugs
+WHERE DRUG_ID = 99999;
+
+UPDATE drugs 
+SET DRUG_NAME = 'Experimental-X-V2' 
+WHERE DRUG_ID = 99999;
+
+
+
+DELETE FROM drugs 
+WHERE DRUG_ID = 99999;
+
